@@ -1,0 +1,63 @@
+Student Exam Score Predictor
+A machine learning application that predicts a student’s exam score based on academic, personal, and environmental factors.
+
+## 🚀 Project Overview
+This application uses a trained XGBoost regression model to estimate a student's expected exam score.
+The UI is built with **PyQt5**, and the backend ML pipeline is written in **Python (scikit-learn + XGBoost)**.
+
+## 🧠 Features
+- Predict exam scores using 14 high-signal features
+- Clean, modern, dark-themed PyQt5 interface
+- XGBoost model trained on 6,500+ real student samples
+- Threshold indicators (Excellent / Moderate / Needs Improvement)
+- Modular architecture (UI → predict.py → model → preprocessing)
+
+## 📁 Folder Structure
+Project/
+│── data/
+│ ├── StudentPerformanceFactors.csv
+│ ├── prediction_samples.csv
+│── models/
+│ └── grade_predictor.pkl
+│── src/
+│ ├── ui.py
+│ ├── predict.py
+│ ├── model_training.py
+│ ├── debug_columns.py
+│── README.md
+│── .gitignore
+
+## 🛠️ Technologies Used
+- Python 3.13
+- PyQt5
+- Pandas
+- scikit-learn
+- XGBoost
+- Joblib
+
+## ▶️ Running the App
+1. Install dependencies:
+pip install -r requirements.txt
+
+2. Run the application:
+python src/ui.py
+
+## 📊 Machine Learning Model
+The XGBoost model was trained using:
+- 6 numeric features
+- 7 categorical features
+- One-hot encoding + StandardScaler preprocessing
+- 500 estimators with tuned hyperparameters
+
+Model MAE: **~0.93**
+
+## 🧪 Training the Model Yourself
+python src/model_training.py
+
+## 👨‍🎓 Made for University Submission
+Designed as a full-stack project showcasing:
+- Data preprocessing
+- Machine learning model pipeline
+- Desktop GUI application
+- Software engineering folder structure
+- GitHub documentation  
